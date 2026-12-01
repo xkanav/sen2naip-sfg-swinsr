@@ -1,0 +1,4 @@
+# Report figures (paper/plot_loss.py, paper/make_visual.py); tested versions.
+matplotlib==3.10.8
+pillow==12.0.0
+numpy==2.4.4

@@ -1,0 +1,91 @@
+[MAG-Swin2SR] Replaced FFN in 36 Swin2SR layers.
+[MAG-Swin2SR] Replaced FFN in 36 Swin2SR layers.
+images: [(601, 'largest gain: +14.47 dB'), (1202, 'largest gain: +11.23 dB'), (829, 'median gain: +1.19 dB'), (2661, 'median gain: +1.21 dB'), (1150, 'smallest gain: -11.99 dB'), (1889, 'smallest gain: -9.59 dB')]
+img 601: Bicubic  20.11 dB / 0.766, SOTA  16.69 dB / 0.755, Ours  31.16 dB / 0.823
+img 1202: Bicubic  19.69 dB / 0.798, SOTA  18.28 dB / 0.803, Ours  29.52 dB / 0.831
+img 829: Bicubic  26.05 dB / 0.684, SOTA  24.41 dB / 0.691, Ours  25.59 dB / 0.754
+img 2661: Bicubic  28.98 dB / 0.805, SOTA  25.14 dB / 0.800, Ours  26.35 dB / 0.812
+img 1150: Bicubic  30.61 dB / 0.936, SOTA  36.03 dB / 0.936, Ours  24.04 dB / 0.935
+img 1889: Bicubic  22.94 dB / 0.775, SOTA  27.98 dB / 0.803, Ours  18.38 dB / 0.784
+wrote /scratch/<user>/sen2naip/results/figures
+=== sfg_pre_e50_s1 start Tuesday 01 December 2026 12:11:06 PM IST
+[MAG-Swin2SR] Replaced FFN in 36 Swin2SR layers.
+[transfer] copied 723 tensors, inflated 3 (['swin2sr.first_convolution.weight', 'upsample.final_convolution.weight', 'upsample.final_convolution.bias']), left at init 252 | 88.2% of parameters copied
+model=sfg pretrained=True params=13.88M train_pairs=2280 iters/epoch=570 gpu=NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb
+epoch 1/50 loss 0.08984 lr 2.00e-04 time 135s
+epoch 2/50 loss 0.08700 lr 1.99e-04 time 134s
+epoch 3/50 loss 0.08632 lr 1.98e-04 time 133s
+epoch 4/50 loss 0.08567 lr 1.97e-04 time 133s
+epoch 5/50 loss 0.08452 lr 1.95e-04 time 133s
+epoch 6/50 loss 0.08354 lr 1.93e-04 time 133s
+epoch 7/50 loss 0.08292 lr 1.91e-04 time 134s
+epoch 8/50 loss 0.08250 lr 1.88e-04 time 133s
+epoch 9/50 loss 0.08217 lr 1.85e-04 time 133s
+epoch 10/50 loss 0.08168 lr 1.81e-04 time 134s
+epoch 11/50 loss 0.08047 lr 1.77e-04 time 134s
+epoch 12/50 loss 0.08077 lr 1.73e-04 time 134s
+epoch 13/50 loss 0.07981 lr 1.69e-04 time 133s
+epoch 14/50 loss 0.07954 lr 1.64e-04 time 133s
+epoch 15/50 loss 0.07940 lr 1.59e-04 time 134s
+epoch 16/50 loss 0.07884 lr 1.54e-04 time 134s
+epoch 17/50 loss 0.07835 lr 1.48e-04 time 134s
+epoch 18/50 loss 0.07795 lr 1.43e-04 time 134s
+epoch 19/50 loss 0.07801 lr 1.37e-04 time 133s
+epoch 20/50 loss 0.07726 lr 1.31e-04 time 134s
+epoch 21/50 loss 0.07669 lr 1.25e-04 time 134s
+epoch 22/50 loss 0.07652 lr 1.19e-04 time 132s
+epoch 23/50 loss 0.07621 lr 1.13e-04 time 134s
+epoch 24/50 loss 0.07549 lr 1.07e-04 time 133s
+epoch 25/50 loss 0.07490 lr 1.00e-04 time 133s
+epoch 26/50 loss 0.07418 lr 9.43e-05 time 133s
+epoch 27/50 loss 0.07386 lr 8.80e-05 time 133s
+epoch 28/50 loss 0.07314 lr 8.19e-05 time 133s
+epoch 29/50 loss 0.07266 lr 7.58e-05 time 133s
+epoch 30/50 loss 0.07205 lr 6.98e-05 time 133s
+epoch 31/50 loss 0.07138 lr 6.39e-05 time 133s
+epoch 32/50 loss 0.07037 lr 5.81e-05 time 133s
+epoch 33/50 loss 0.07047 lr 5.26e-05 time 133s
+epoch 34/50 loss 0.06990 lr 4.72e-05 time 133s
+epoch 35/50 loss 0.06919 lr 4.20e-05 time 136s
+epoch 36/50 loss 0.06887 lr 3.71e-05 time 138s
+epoch 37/50 loss 0.06827 lr 3.24e-05 time 136s
+epoch 38/50 loss 0.06775 lr 2.80e-05 time 134s
+epoch 39/50 loss 0.06737 lr 2.38e-05 time 138s
+epoch 40/50 loss 0.06729 lr 2.00e-05 time 137s
+epoch 41/50 loss 0.06659 lr 1.65e-05 time 136s
+epoch 42/50 loss 0.06600 lr 1.33e-05 time 137s
+epoch 43/50 loss 0.06616 lr 1.05e-05 time 137s
+epoch 44/50 loss 0.06557 lr 7.99e-06 time 133s
+epoch 45/50 loss 0.06536 lr 5.87e-06 time 132s
+epoch 46/50 loss 0.06524 lr 4.13e-06 time 133s
+epoch 47/50 loss 0.06522 lr 2.76e-06 time 133s
+epoch 48/50 loss 0.06494 lr 1.78e-06 time 133s
+epoch 49/50 loss 0.06503 lr 1.20e-06 time 133s
+epoch 50/50 loss 0.06474 lr 1.00e-06 time 133s
+training complete
+[MAG-Swin2SR] Replaced FFN in 36 Swin2SR layers.
+{
+ "psnr_rgbn": 23.40899004912891,
+ "ssim_rgbn": 0.6692572023332396,
+ "mae_rgbn": 0.05803064137304667,
+ "psnr_rgbn_bc": 26.533761135816135,
+ "cpsnr_rgbn": 27.067666782216612,
+ "psnr_rgb": 24.05729562660533,
+ "ssim_rgb": 0.6755177574003883,
+ "mae_rgb": 0.0553822246791804,
+ "psnr_rgb_bc": 27.012925999229143,
+ "cpsnr_rgb": 27.623373677223665,
+ "n": 571,
+ "method": "/scratch/<user>/sen2naip/runs/sfg_pre_e50_s1",
+ "ckpt": "final.pt",
+ "subset": "test"
+}
+=== sfg_pre_e50_s1 end Tuesday 01 December 2026 02:06:09 PM IST
+=== sfg_scratch_e50_s2 start Tuesday 01 December 2026 02:06:09 PM IST
+[MAG-Swin2SR] Replaced FFN in 36 Swin2SR layers.
+model=sfg pretrained=False params=13.88M train_pairs=2280 iters/epoch=570 gpu=NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb
+epoch 1/50 loss 0.10034 lr 2.00e-04 time 135s
+epoch 2/50 loss 0.09583 lr 1.99e-04 time 132s
+epoch 3/50 loss 0.09280 lr 1.98e-04 time 133s
+epoch 4/50 loss 0.09042 lr 1.97e-04 time 133s
+[2026-12-01T14:15:30.599] error: *** JOB 18790 ON cn02 CANCELLED AT 2026-12-01T14:15:30 DUE TO TIME LIMIT ***

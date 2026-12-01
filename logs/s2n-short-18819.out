@@ -1,0 +1,149 @@
+re-evaluated sfg_scratch_s0
+re-evaluated sfg_pre_s0
+re-evaluated sfg_pre_e50_s1
+=== sfgh_pre_e50_s1 start Tuesday 01 December 2026 02:24:26 PM IST
+[MAG-Swin2SR] Replaced FFN in 36 Swin2SR layers.
+[transfer] copied 723 tensors, inflated 3 (['swin2sr.first_convolution.weight', 'upsample.final_convolution.weight', 'upsample.final_convolution.bias']), left at init 252 | 88.2% of parameters copied
+model=sfgh pretrained=True params=13.89M train_pairs=2280 iters/epoch=570 gpu=NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb
+epoch 1/50 loss 0.08852 lr 2.00e-04 time 136s
+epoch 2/50 loss 0.08616 lr 1.99e-04 time 134s
+epoch 3/50 loss 0.08548 lr 1.98e-04 time 135s
+epoch 4/50 loss 0.08493 lr 1.97e-04 time 135s
+epoch 5/50 loss 0.08393 lr 1.95e-04 time 135s
+epoch 6/50 loss 0.08292 lr 1.93e-04 time 135s
+epoch 7/50 loss 0.08300 lr 1.91e-04 time 135s
+epoch 8/50 loss 0.08189 lr 1.88e-04 time 135s
+epoch 9/50 loss 0.08124 lr 1.85e-04 time 135s
+epoch 10/50 loss 0.08134 lr 1.81e-04 time 135s
+epoch 11/50 loss 0.08049 lr 1.77e-04 time 134s
+epoch 12/50 loss 0.08011 lr 1.73e-04 time 135s
+epoch 13/50 loss 0.07949 lr 1.69e-04 time 135s
+epoch 14/50 loss 0.07896 lr 1.64e-04 time 135s
+epoch 15/50 loss 0.07839 lr 1.59e-04 time 135s
+epoch 16/50 loss 0.07818 lr 1.54e-04 time 135s
+epoch 17/50 loss 0.07792 lr 1.48e-04 time 135s
+epoch 18/50 loss 0.07754 lr 1.43e-04 time 135s
+epoch 19/50 loss 0.07702 lr 1.37e-04 time 134s
+epoch 20/50 loss 0.07668 lr 1.31e-04 time 135s
+epoch 21/50 loss 0.07625 lr 1.25e-04 time 135s
+epoch 22/50 loss 0.07604 lr 1.19e-04 time 138s
+epoch 23/50 loss 0.07547 lr 1.13e-04 time 138s
+epoch 24/50 loss 0.07506 lr 1.07e-04 time 139s
+epoch 25/50 loss 0.07431 lr 1.00e-04 time 138s
+epoch 26/50 loss 0.07376 lr 9.43e-05 time 139s
+epoch 27/50 loss 0.07348 lr 8.80e-05 time 139s
+epoch 28/50 loss 0.07242 lr 8.19e-05 time 138s
+epoch 29/50 loss 0.07166 lr 7.58e-05 time 138s
+epoch 30/50 loss 0.07115 lr 6.98e-05 time 138s
+epoch 31/50 loss 0.07069 lr 6.39e-05 time 140s
+epoch 32/50 loss 0.07003 lr 5.81e-05 time 138s
+epoch 33/50 loss 0.06991 lr 5.26e-05 time 137s
+epoch 34/50 loss 0.06935 lr 4.72e-05 time 137s
+epoch 35/50 loss 0.06858 lr 4.20e-05 time 139s
+epoch 36/50 loss 0.06856 lr 3.71e-05 time 139s
+epoch 37/50 loss 0.06790 lr 3.24e-05 time 139s
+epoch 38/50 loss 0.06731 lr 2.80e-05 time 136s
+epoch 39/50 loss 0.06711 lr 2.38e-05 time 135s
+epoch 40/50 loss 0.06633 lr 2.00e-05 time 135s
+epoch 41/50 loss 0.06660 lr 1.65e-05 time 135s
+epoch 42/50 loss 0.06600 lr 1.33e-05 time 134s
+epoch 43/50 loss 0.06582 lr 1.05e-05 time 135s
+epoch 44/50 loss 0.06545 lr 7.99e-06 time 135s
+epoch 45/50 loss 0.06514 lr 5.87e-06 time 135s
+epoch 46/50 loss 0.06504 lr 4.13e-06 time 135s
+epoch 47/50 loss 0.06496 lr 2.76e-06 time 134s
+epoch 48/50 loss 0.06472 lr 1.78e-06 time 135s
+epoch 49/50 loss 0.06446 lr 1.20e-06 time 135s
+epoch 50/50 loss 0.06450 lr 1.00e-06 time 135s
+training complete
+[MAG-Swin2SR] Replaced FFN in 36 Swin2SR layers.
+{
+ "psnr_rgbn": 23.44335535588429,
+ "ssim_rgbn": 0.671650948039247,
+ "mae_rgbn": 0.057989808816581105,
+ "psnr_rgbn_bc": 26.709395654321646,
+ "cpsnr_rgbn": 27.221028486651875,
+ "psnr_rgb": 24.096425324864114,
+ "ssim_rgb": 0.6780820711917358,
+ "mae_rgb": 0.055414538533705586,
+ "psnr_rgb_bc": 27.143083306899552,
+ "cpsnr_rgb": 27.716209269811095,
+ "n": 571,
+ "method": "/scratch/<user>/sen2naip/runs/sfgh_pre_e50_s1",
+ "ckpt": "final.pt",
+ "subset": "test"
+}
+=== sfgh_pre_e50_s1 end Tuesday 01 December 2026 04:21:22 PM IST
+=== sfghr_pre_e50_s1 start Tuesday 01 December 2026 04:21:22 PM IST
+[MAG-Swin2SR] Replaced FFN in 36 Swin2SR layers.
+[transfer] copied 723 tensors, inflated 3 (['swin2sr.first_convolution.weight', 'upsample.final_convolution.weight', 'upsample.final_convolution.bias']), left at init 252 | 88.2% of parameters copied
+model=sfghr pretrained=True params=13.89M train_pairs=2280 iters/epoch=570 gpu=NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb
+epoch 1/50 loss 0.08767 lr 2.00e-04 time 138s
+epoch 2/50 loss 0.08512 lr 1.99e-04 time 137s
+epoch 3/50 loss 0.08386 lr 1.98e-04 time 135s
+epoch 4/50 loss 0.08315 lr 1.97e-04 time 136s
+epoch 5/50 loss 0.08283 lr 1.95e-04 time 137s
+epoch 6/50 loss 0.08259 lr 1.93e-04 time 136s
+epoch 7/50 loss 0.08241 lr 1.91e-04 time 137s
+epoch 8/50 loss 0.08240 lr 1.88e-04 time 135s
+epoch 9/50 loss 0.08237 lr 1.85e-04 time 137s
+epoch 10/50 loss 0.08200 lr 1.81e-04 time 137s
+epoch 11/50 loss 0.08180 lr 1.77e-04 time 136s
+epoch 12/50 loss 0.08188 lr 1.73e-04 time 136s
+epoch 13/50 loss 0.08260 lr 1.69e-04 time 136s
+epoch 14/50 loss 0.08180 lr 1.64e-04 time 135s
+epoch 15/50 loss 0.08192 lr 1.59e-04 time 134s
+epoch 16/50 loss 0.08154 lr 1.54e-04 time 134s
+epoch 17/50 loss 0.08135 lr 1.48e-04 time 135s
+epoch 18/50 loss 0.08146 lr 1.43e-04 time 137s
+epoch 19/50 loss 0.08136 lr 1.37e-04 time 140s
+epoch 20/50 loss 0.08125 lr 1.31e-04 time 135s
+epoch 21/50 loss 0.08117 lr 1.25e-04 time 135s
+epoch 22/50 loss 0.08117 lr 1.19e-04 time 136s
+epoch 23/50 loss 0.08150 lr 1.13e-04 time 136s
+epoch 24/50 loss 0.08106 lr 1.07e-04 time 136s
+epoch 25/50 loss 0.08071 lr 1.00e-04 time 136s
+epoch 26/50 loss 0.08111 lr 9.43e-05 time 136s
+epoch 27/50 loss 0.08057 lr 8.80e-05 time 136s
+epoch 28/50 loss 0.08122 lr 8.19e-05 time 135s
+epoch 29/50 loss 0.08081 lr 7.58e-05 time 136s
+epoch 30/50 loss 0.08074 lr 6.98e-05 time 136s
+epoch 31/50 loss 0.08100 lr 6.39e-05 time 135s
+epoch 32/50 loss 0.08033 lr 5.81e-05 time 136s
+epoch 33/50 loss 0.08063 lr 5.26e-05 time 136s
+epoch 34/50 loss 0.08048 lr 4.72e-05 time 135s
+epoch 35/50 loss 0.08061 lr 4.20e-05 time 136s
+epoch 36/50 loss 0.08022 lr 3.71e-05 time 136s
+epoch 37/50 loss 0.08059 lr 3.24e-05 time 138s
+epoch 38/50 loss 0.08031 lr 2.80e-05 time 138s
+epoch 39/50 loss 0.08056 lr 2.38e-05 time 138s
+epoch 40/50 loss 0.08052 lr 2.00e-05 time 137s
+epoch 41/50 loss 0.08013 lr 1.65e-05 time 137s
+epoch 42/50 loss 0.08010 lr 1.33e-05 time 137s
+epoch 43/50 loss 0.08012 lr 1.05e-05 time 137s
+epoch 44/50 loss 0.08030 lr 7.99e-06 time 138s
+epoch 45/50 loss 0.07990 lr 5.87e-06 time 138s
+epoch 46/50 loss 0.08009 lr 4.13e-06 time 137s
+epoch 47/50 loss 0.07996 lr 2.76e-06 time 137s
+epoch 48/50 loss 0.07978 lr 1.78e-06 time 138s
+epoch 49/50 loss 0.08003 lr 1.20e-06 time 137s
+epoch 50/50 loss 0.08011 lr 1.00e-06 time 135s
+training complete
+[MAG-Swin2SR] Replaced FFN in 36 Swin2SR layers.
+{
+ "psnr_rgbn": 22.919616619162493,
+ "ssim_rgbn": 0.661272377862489,
+ "mae_rgbn": 0.06317371101379039,
+ "psnr_rgbn_bc": 27.061996557844534,
+ "cpsnr_rgbn": 27.651065331368475,
+ "psnr_rgb": 23.575982189943645,
+ "ssim_rgb": 0.6661477922549551,
+ "mae_rgb": 0.06052973029430948,
+ "psnr_rgb_bc": 27.42895894435639,
+ "cpsnr_rgb": 28.067871154186644,
+ "n": 571,
+ "method": "/scratch/<user>/sen2naip/runs/sfghr_pre_e50_s1",
+ "ckpt": "final.pt",
+ "subset": "test"
+}
+=== sfghr_pre_e50_s1 end Tuesday 01 December 2026 06:18:25 PM IST

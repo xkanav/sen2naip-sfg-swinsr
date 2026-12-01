@@ -1,0 +1,11 @@
+# data, checkpoints and environments are not tracked
+data/
+runs/
+env/
+hf_cache/
+*.pt
+*.npy
+*.npz
+__pycache__/
+*.pyc
+.DS_Store

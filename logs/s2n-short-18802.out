@@ -1,0 +1,84 @@
+=== sfg_scratch_e50_s1 start Tuesday 01 December 2026 02:30:01 PM IST
+[MAG-Swin2SR] Replaced FFN in 36 Swin2SR layers.
+model=sfg pretrained=False params=13.88M train_pairs=2280 iters/epoch=570 gpu=NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb
+epoch 1/50 loss 0.10106 lr 2.00e-04 time 135s
+epoch 2/50 loss 0.09486 lr 1.99e-04 time 132s
+epoch 3/50 loss 0.09234 lr 1.98e-04 time 132s
+epoch 4/50 loss 0.09035 lr 1.97e-04 time 132s
+epoch 5/50 loss 0.09007 lr 1.95e-04 time 133s
+epoch 6/50 loss 0.08889 lr 1.93e-04 time 134s
+epoch 7/50 loss 0.08797 lr 1.91e-04 time 133s
+epoch 8/50 loss 0.08781 lr 1.88e-04 time 132s
+epoch 9/50 loss 0.08754 lr 1.85e-04 time 132s
+epoch 10/50 loss 0.08694 lr 1.81e-04 time 132s
+epoch 11/50 loss 0.08602 lr 1.77e-04 time 132s
+epoch 12/50 loss 0.08667 lr 1.73e-04 time 133s
+epoch 13/50 loss 0.08626 lr 1.69e-04 time 133s
+epoch 14/50 loss 0.08575 lr 1.64e-04 time 133s
+epoch 15/50 loss 0.08589 lr 1.59e-04 time 132s
+epoch 16/50 loss 0.08562 lr 1.54e-04 time 132s
+epoch 17/50 loss 0.08536 lr 1.48e-04 time 132s
+epoch 18/50 loss 0.08541 lr 1.43e-04 time 133s
+epoch 19/50 loss 0.08544 lr 1.37e-04 time 133s
+epoch 20/50 loss 0.08517 lr 1.31e-04 time 135s
+epoch 21/50 loss 0.08537 lr 1.25e-04 time 136s
+epoch 22/50 loss 0.08535 lr 1.19e-04 time 136s
+epoch 23/50 loss 0.08474 lr 1.13e-04 time 136s
+epoch 24/50 loss 0.08499 lr 1.07e-04 time 138s
+epoch 25/50 loss 0.08467 lr 1.00e-04 time 138s
+epoch 26/50 loss 0.08475 lr 9.43e-05 time 137s
+epoch 27/50 loss 0.08425 lr 8.80e-05 time 134s
+epoch 28/50 loss 0.08402 lr 8.19e-05 time 136s
+epoch 29/50 loss 0.08438 lr 7.58e-05 time 138s
+epoch 30/50 loss 0.08409 lr 6.98e-05 time 136s
+epoch 31/50 loss 0.08406 lr 6.39e-05 time 134s
+epoch 32/50 loss 0.08395 lr 5.81e-05 time 136s
+epoch 33/50 loss 0.08403 lr 5.26e-05 time 138s
+epoch 34/50 loss 0.08374 lr 4.72e-05 time 136s
+epoch 35/50 loss 0.08376 lr 4.20e-05 time 137s
+epoch 36/50 loss 0.08424 lr 3.71e-05 time 134s
+epoch 37/50 loss 0.08390 lr 3.24e-05 time 133s
+epoch 38/50 loss 0.08365 lr 2.80e-05 time 132s
+epoch 39/50 loss 0.08327 lr 2.38e-05 time 132s
+epoch 40/50 loss 0.08344 lr 2.00e-05 time 132s
+epoch 41/50 loss 0.08324 lr 1.65e-05 time 132s
+epoch 42/50 loss 0.08321 lr 1.33e-05 time 132s
+epoch 43/50 loss 0.08315 lr 1.05e-05 time 132s
+epoch 44/50 loss 0.08298 lr 7.99e-06 time 132s
+epoch 45/50 loss 0.08314 lr 5.87e-06 time 132s
+epoch 46/50 loss 0.08300 lr 4.13e-06 time 132s
+epoch 47/50 loss 0.08317 lr 2.76e-06 time 132s
+epoch 48/50 loss 0.08324 lr 1.78e-06 time 133s
+epoch 49/50 loss 0.08298 lr 1.20e-06 time 132s
+epoch 50/50 loss 0.08295 lr 1.00e-06 time 132s
+training complete
+[MAG-Swin2SR] Replaced FFN in 36 Swin2SR layers.
+{
+ "psnr_rgbn": 22.471181194766288,
+ "ssim_rgbn": 0.6578061754784126,
+ "mae_rgbn": 0.06682007283334766,
+ "psnr_rgbn_bc": 26.36484625246427,
+ "cpsnr_rgbn": 26.868251324969712,
+ "psnr_rgb": 23.040016780222313,
+ "ssim_rgb": 0.662248112943362,
+ "mae_rgb": 0.06444311308076399,
+ "psnr_rgb_bc": 26.660368615738015,
+ "cpsnr_rgb": 27.20360390742073,
+ "n": 571,
+ "method": "/scratch/<user>/sen2naip/runs/sfg_scratch_e50_s1",
+ "ckpt": "final.pt",
+ "subset": "test"
+}
+=== sfg_scratch_e50_s1 end Tuesday 01 December 2026 04:24:51 PM IST
+=== sfg_scratch_e50_s2 start Tuesday 01 December 2026 04:24:51 PM IST
+[MAG-Swin2SR] Replaced FFN in 36 Swin2SR layers.
+Traceback (most recent call last):
+  File "/scratch/<user>/sen2naip/code/train.py", line 173, in <module>
+    main()
+  File "/scratch/<user>/sen2naip/code/train.py", line 127, in main
+    torch.set_rng_state(ck["rng_cpu"]); torch.cuda.set_rng_state(ck["rng_cuda"])
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/<user>/sen2naip/env/lib/python3.11/site-packages/torch/random.py", line 19, in set_rng_state
+    default_generator.set_state(new_state)
+TypeError: RNG state must be a torch.ByteTensor
+=== sfg_scratch_e50_s2 end Tuesday 01 December 2026 04:24:56 PM IST
